@@ -1,8 +1,10 @@
+
+
 境内普通商户
 
 | 接口名称  | 请求/响应  |  适合对象|官方文档|
 | ------------ | ------------ | ------------ |------------ |
-|  企业付款 | client.SendAsync<TransfersResponse>(new TransfersRequest()) | 境内普通商户|https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=14_2  |
+|  企业付款 | client.SendAsync<TransfersResponse>(new TransfersRequest()) | 境内普通商户|[微信支付文档](https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=14_2)  |
 |  查询企业付款 | client.SendAsync<TransferQueryResponse>(new TransferQueryRequest()) | 境内普通商户 |https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=14_3 |
 |  企业付款到银行卡API | client.SendAsync<PayBankResponse>(new PayBankRequest()) | 境内普通商户 |https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=24_2  |
 |  查询企业付款银行卡API | client.SendAsync<PayBankQueryResponse>(new PayBankQueryRequest()) | 境内普通商户 |https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=24_3  |
